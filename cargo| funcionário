@@ -1,0 +1,9 @@
+cargo={"analista","estagiário","gerente"}
+diadasemana={"segunda","terça","quarta","quinta","sexta","sabado","domingo"}
+
+funcinário= input("Digite seu cargo:")
+dia= input("Digite o dia da semana:")
+if funcionário in funcionário and diadasemana in dia
+print ("ACESSO PERMITIDO!")
+else:
+print ("ACESSO NEGADO!")
